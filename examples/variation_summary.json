@@ -1,0 +1,32 @@
+{
+  "project": "Block D, 4-storey residential, 48 units",
+  "contract_sum": 12400000.0,
+  "original_completion": "2026-12-28",
+  "total_variations": 14,
+  "counts_by_status": {
+    "Proposed": 2,
+    "Submitted": 2,
+    "Approved": 6,
+    "Rejected": 2,
+    "Withdrawn": 0,
+    "Implemented": 2
+  },
+  "counts_by_category": {
+    "Design": 2,
+    "Client instruction": 4,
+    "Site condition": 3,
+    "Authority requirement": 2,
+    "Omission": 2,
+    "Provisional sum": 1,
+    "Other": 0
+  },
+  "approved_cost": 123750.0,
+  "approved_time_days": 18,
+  "pending_cost": 62400.0,
+  "pending_time_days": 11,
+  "rejected_cost": 33400.0,
+  "implemented_cost": 13600.0,
+  "revised_contract_sum": 12523750.0,
+  "percent_change": 0.9979838709677419,
+  "revised_completion": "2027-01-15"
+}
